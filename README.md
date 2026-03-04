@@ -15,3 +15,9 @@ Protects EHR records from Harvest-Now-Decrypt-Later. Solo-built, zero-budget.
 
 Free pilots for Belgian hospitals/Gaia-X. Contact: suzybutton75@gmail.com
 
+graph LR
+A[Sovereign Cloud API] --> B(Kyber KEM)
+B --> C(Dilithium Sign)
+C --> D(Pandas EHR Norm)
+D --> E(Grafana Metrics)
+E --> F(Stratix SIEM)
